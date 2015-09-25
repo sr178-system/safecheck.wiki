@@ -1,1 +1,3 @@
-Welcome to the safecheck wiki!
+* [接口文档]
+* [上传图片demo]
+* [密码加密demo]
